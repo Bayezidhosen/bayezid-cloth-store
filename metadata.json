@@ -1,0 +1,6 @@
+{
+  "name": "Bayezid Fashion",
+  "description": "Premium Clothing Store App with modern Material 3 design, local Room database caching, dynamic dark mode, and elegant shopping experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
